@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "I've pulled your tides for four billion years, and your brightest species still looks up at me asking for a sign."
+ENTRY = "I've pulled your tides for four billion years, and your brightest species still stares up at me asking for a sign."
 
 
 def main():
